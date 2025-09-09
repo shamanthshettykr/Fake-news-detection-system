@@ -1,0 +1,14 @@
+# Text preprocessing dependencies
+# The text_preprocessor.py module uses only Python standard library
+# No external dependencies required for basic functionality
+
+# Machine Learning dependencies
+scikit-learn>=1.0.0
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Optional: For advanced NLP preprocessing (uncomment if needed)
+# nltk>=3.8
+# spacy>=3.4.0
