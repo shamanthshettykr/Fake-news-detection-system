@@ -6,6 +6,14 @@ This project provides a comprehensive fake news detection system using machine l
 
 Fake news detection is a critical application of natural language processing and machine learning. This system analyzes text content to determine the authenticity of news articles, helping combat misinformation in digital media.
 
+### **Key Capabilities:**
+- 📰 **News Article Classification** - Distinguish between real and fake news
+- 🔍 **Text Analysis** - Advanced preprocessing and feature extraction
+- 🤖 **Multiple Algorithms** - Logistic Regression and Naive Bayes models
+- 📊 **Performance Metrics** - Comprehensive evaluation and comparison
+- 💾 **Model Persistence** - Save and load trained models
+- 🎯 **Real-time Prediction** - Classify new articles with confidence scores
+
 ## Features
 
 ### 🔧 Text Preprocessing
